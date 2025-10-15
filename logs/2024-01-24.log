@@ -1,0 +1,217 @@
+01/24/2024 18:55:06 PM - INFO - 日志系统初始化结束！
+01/24/2024 18:55:07 PM - INFO - 开始初始化信息
+01/24/2024 18:55:07 PM - INFO - 初始化结束
+01/24/2024 18:55:10 PM - INFO - 点击了开始按钮
+01/24/2024 18:55:10 PM - INFO - 元神启动
+01/24/2024 18:55:10 PM - INFO - 开始读取config
+01/24/2024 18:55:10 PM - INFO - 读取配置完毕
+01/24/2024 18:55:10 PM - INFO - 开始采集转换
+01/24/2024 18:55:10 PM - INFO - 开始循环跑模式
+01/24/2024 18:55:10 PM - INFO - 开始U8_T3模式
+01/24/2024 18:55:26 PM - INFO - 获取能用来恢复的备份信息:[['D:\\自动化处理导账\\用友\\593292\\077\\20240123\\UFDATA.bak', '593292', '20240123']]
+01/24/2024 18:55:26 PM - INFO - 判断是批量采集还是单个循环
+01/24/2024 18:55:26 PM - INFO - 单个循环采集-转换模式
+01/24/2024 18:55:26 PM - INFO - 开始593292的20240123的采集-转换
+01/24/2024 18:55:26 PM - INFO - 开始593292的20240123的数据恢复
+01/24/2024 18:55:26 PM - INFO - T3模式恢复
+01/24/2024 18:55:26 PM - INFO - 测试数据库连接
+01/24/2024 18:55:26 PM - INFO - 测试数据库连接成功
+01/24/2024 18:55:26 PM - INFO - **获取数据库D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak所有的表名字
+01/24/2024 18:55:50 PM - INFO - **获取D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak所有的数据库名字成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:55:50 PM - INFO - **获取数据列表开始
+01/24/2024 18:55:50 PM - INFO - **获取数据列表成功
+01/24/2024 18:56:17 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2005_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 1,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2005\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2005\ufdata.ldf'
+                                        
+01/24/2024 18:56:31 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2006_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 2,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2006\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2006\ufdata.ldf'
+                                        
+01/24/2024 18:56:44 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2007_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 3,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2007\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2007\ufdata.ldf'
+                                        
+01/24/2024 18:56:58 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2008_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 4,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2008\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2008\ufdata.ldf'
+                                        
+01/24/2024 18:57:12 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2009_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 5,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2009\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2009\ufdata.ldf'
+                                        
+01/24/2024 18:57:26 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2010_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 6,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2010\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2010\ufdata.ldf'
+                                        
+01/24/2024 18:57:40 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2011_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 7,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2011\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2011\ufdata.ldf'
+                                        
+01/24/2024 18:57:54 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2012_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 8,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2012\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2012\ufdata.ldf'
+                                        
+01/24/2024 18:58:08 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2013_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 9,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2013\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2013\ufdata.ldf'
+                                        
+01/24/2024 18:58:23 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2014_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 10,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2014\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2014\ufdata.ldf'
+                                        
+01/24/2024 18:58:37 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2015_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 11,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2015\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2015\ufdata.ldf'
+                                        
+01/24/2024 18:58:52 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2016_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 12,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2016\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2016\ufdata.ldf'
+                                        
+01/24/2024 18:59:07 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2017_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 13,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2017\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2017\ufdata.ldf'
+                                        
+01/24/2024 18:59:21 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2018_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 14,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2018\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2018\ufdata.ldf'
+                                        
+01/24/2024 18:59:35 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2019_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 15,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2019\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2019\ufdata.ldf'
+                                        
+01/24/2024 18:59:51 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2020_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 16,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2020\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2020\ufdata.ldf'
+                                        
+01/24/2024 19:00:04 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2021_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 17,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2021\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2021\ufdata.ldf'
+                                        
+01/24/2024 19:00:21 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2022_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 18,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2022\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2022\ufdata.ldf'
+                                        
+01/24/2024 19:00:37 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_077_2023_593292] FROM  DISK = N'D:\自动化处理导账\用友\593292\077\20240123\UFDATA.bak' WITH  FILE = 19,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2023\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\593292\20240123\UFDATA_077_2023\ufdata.ldf'
+                                        
+01/24/2024 19:00:37 PM - INFO - 开始593292的20240123的数据恢复结束
+01/24/2024 19:00:37 PM - INFO - 593292的20240123的数据恢复成功
+01/24/2024 19:00:37 PM - INFO - 开始593292的20240123的数据采集
+01/24/2024 19:00:37 PM - INFO - U8_T3模式开始采集
+01/24/2024 19:00:38 PM - INFO - 寻找图标
+01/24/2024 19:00:38 PM - INFO - 找到图标
+01/24/2024 19:00:38 PM - INFO - 双击打开图标
+01/24/2024 19:00:43 PM - INFO - 寻找登录界面
+01/24/2024 19:00:44 PM - INFO - 找到登录界面
+01/24/2024 19:00:48 PM - INFO - 寻找主界面
+01/24/2024 19:00:48 PM - INFO - 找到主界面
+01/24/2024 19:00:51 PM - INFO - 寻找对应产品的按钮
+01/24/2024 19:00:51 PM - INFO - 找到对应产品的按钮
+01/24/2024 19:00:53 PM - INFO - 寻找对应产品采集的主界面
+01/24/2024 19:00:53 PM - INFO - 找到对应产品采集的主界面
+01/24/2024 19:00:56 PM - INFO - 寻找对应的产品主界面
+01/24/2024 19:00:56 PM - INFO - 找到对应的产品主界面
+01/24/2024 19:00:57 PM - INFO - 寻找对应的采集模式
+01/24/2024 19:00:58 PM - INFO - 找到对应的采集模式
+01/24/2024 19:00:59 PM - INFO - 输入IP
+01/24/2024 19:01:02 PM - INFO - 输入SA用户
+01/24/2024 19:01:03 PM - INFO - 输入密码
+01/24/2024 19:01:04 PM - INFO - 输入输出路径
+01/24/2024 19:01:07 PM - INFO - 寻找数据测试的按钮
+01/24/2024 19:01:10 PM - INFO - 找到数据库测试按钮，并点击
+01/24/2024 19:01:13 PM - INFO - 判断数据连接是否成功
+01/24/2024 19:01:14 PM - INFO - 数据连接成功
+01/24/2024 19:01:17 PM - INFO - 寻找读取按钮
+01/24/2024 19:01:18 PM - INFO - 找到读取按钮
+01/24/2024 19:01:26 PM - INFO - 判断是否读取成功
+01/24/2024 19:01:27 PM - INFO - 读取成功
+01/24/2024 19:01:30 PM - INFO - 寻找批量转换菜单
+01/24/2024 19:01:31 PM - INFO - 找到批量转换菜单
+01/24/2024 19:01:31 PM - INFO - 寻找批量转换按钮
+01/24/2024 19:01:32 PM - INFO - 找到批量转换按钮
+01/24/2024 19:01:33 PM - INFO - 寻找全选按钮
+01/24/2024 19:01:34 PM - INFO - 全选开始采集
+01/24/2024 19:05:12 PM - INFO - 采集成功
+01/24/2024 19:05:12 PM - INFO - 593292的20240123的数据采集结束
+01/24/2024 19:05:12 PM - INFO - 593292的20240123的数据采集成功
+01/24/2024 19:05:12 PM - INFO - 开始593292的20240123的数据转换
+01/24/2024 19:05:12 PM - INFO - 开始寻找图标
+01/24/2024 19:05:12 PM - INFO - 双击打开图标成功
+01/24/2024 19:05:16 PM - INFO - 开始寻找登录页面
+01/24/2024 19:05:21 PM - INFO - 开始寻找主界面
+01/24/2024 19:05:21 PM - INFO - 寻找到主界面
+01/24/2024 19:05:21 PM - INFO - 寻找程序主界面
+01/24/2024 19:05:21 PM - INFO - 找到程序主界面
+01/24/2024 19:05:26 PM - INFO - 寻找【打开目录】按钮
+01/24/2024 19:05:26 PM - INFO - 找到【打开目录】按钮
+01/24/2024 19:05:32 PM - INFO - 寻找输入路径的框
+01/24/2024 19:05:32 PM - INFO - 找到输入路径的框
+01/24/2024 19:05:37 PM - INFO - 寻找AUG目录
+01/24/2024 19:05:37 PM - INFO - 找到AUG目录，输入目录
+01/24/2024 19:05:42 PM - INFO - 判断是否没有AUG文件
+01/24/2024 19:05:43 PM - INFO - 全选AUG文件
+01/24/2024 19:05:43 PM - INFO - 寻找【打开】按钮
+01/24/2024 19:05:43 PM - INFO - 找到【打开】按钮
+01/24/2024 19:05:43 PM - INFO - 判断有没有打开成功
+01/24/2024 19:05:47 PM - INFO - 打开成功
+01/24/2024 19:05:53 PM - INFO - 寻找【开始转换】按钮
+01/24/2024 19:05:54 PM - INFO - 判断是否没有模板
+01/24/2024 19:05:54 PM - INFO - 有模板
+01/24/2024 19:18:08 PM - INFO - 转换结束
+01/24/2024 19:18:14 PM - INFO - 593292的20240123的数据转换成功
+01/24/2024 19:18:14 PM - INFO - 开始593292的20240123的数据整理
+01/24/2024 19:18:14 PM - INFO - 读取到593292的20240123的信息，采集转换完毕
+01/24/2024 19:18:14 PM - INFO - 开始U8_V10模式
+01/24/2024 19:18:14 PM - INFO - 获取能用来恢复的备份信息:[]
+01/24/2024 19:18:14 PM - INFO - 判断是批量采集还是单个循环
+01/24/2024 19:18:14 PM - INFO - 单个循环采集-转换模式
+01/24/2024 19:18:14 PM - WARNING - 没有读取到bak路径
+01/24/2024 19:18:14 PM - INFO - 开始T+模式
+01/24/2024 19:18:14 PM - INFO - 获取能用来恢复的备份信息:[]
+01/24/2024 19:18:14 PM - INFO - 判断是批量采集还是单个循环
+01/24/2024 19:18:14 PM - INFO - 单个循环采集-转换模式
+01/24/2024 19:18:14 PM - WARNING - 没有读取到bak路径
+01/24/2024 19:18:14 PM - INFO - 开始Kis模式
+01/24/2024 19:18:14 PM - INFO - 获取能用来恢复的备份信息:[]
+01/24/2024 19:18:14 PM - INFO - 判断是批量采集还是单个循环
+01/24/2024 19:18:14 PM - INFO - 单个循环采集-转换模式
+01/24/2024 19:18:14 PM - WARNING - 没有读取到bak路径
+01/24/2024 19:18:17 PM - INFO - 所有步骤完成

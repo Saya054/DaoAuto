@@ -1,0 +1,371 @@
+10/16/2023 14:02:59 PM - INFO - 日志系统初始化结束！
+10/16/2023 14:03:00 PM - INFO - 开始初始化信息
+10/16/2023 14:03:00 PM - INFO - 初始化结束
+10/16/2023 14:03:12 PM - INFO - 点击了开始按钮
+10/16/2023 14:03:12 PM - INFO - 元神启动
+10/16/2023 14:03:12 PM - INFO - 开始读取config
+10/16/2023 14:03:12 PM - INFO - 读取配置完毕
+10/16/2023 14:03:12 PM - INFO - 开始采集转换
+10/16/2023 14:03:12 PM - INFO - 开始循环跑模式
+10/16/2023 14:03:12 PM - INFO - 开始U8_T3模式
+10/16/2023 14:03:38 PM - INFO - 获取能用来恢复的备份信息:[['D:\\自动化处理导账\\用友\\HKJ-564050\\万豪帐套备份20231011\\UFDATA.bak', 'HKJ-564050', '万豪帐套备份20231011'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\中力阿姆帐套备份20231012\\UFDATA.bak', 'HKJ-564050', '中力阿姆帐套备份20231012'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\双煜帐套备份20231007\\UFDATA.bak', 'HKJ-564050', '双煜帐套备份20231007'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\衣午秀帐套备份20231008\\UFDATA.bak', 'HKJ-564050', '衣午秀帐套备份20231008'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\诺澜帐套备份20231006\\UFDATA.bak', 'HKJ-564050', '诺澜帐套备份20231006'], ['D:\\自动化处理导账\\用友\\YDZCW-562857\\用友备份\\UFDATA.bak', 'YDZCW-562857', '用友备份'], ['D:\\自动化处理导账\\用友\\YDZPT-563851\\UFDATA.bak', 'YDZPT-563851', 'UFDATA']]
+10/16/2023 14:03:38 PM - INFO - 判断是批量采集还是单个循环
+10/16/2023 14:03:38 PM - INFO - 单个循环采集-转换模式
+10/16/2023 14:03:38 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的采集-转换
+10/16/2023 14:03:38 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的数据恢复
+10/16/2023 14:03:38 PM - INFO - T3模式恢复
+10/16/2023 14:03:38 PM - INFO - 测试数据库连接
+10/16/2023 14:03:39 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:40 PM - WARNING - 恢复失败,HKJ-564050|万豪帐套备份20231011，连接失败
+10/16/2023 14:03:40 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的数据恢复结束
+10/16/2023 14:03:40 PM - WARNING - HKJ-564050的万豪帐套备份20231011的数据恢复失败
+10/16/2023 14:03:40 PM - INFO - 开始HKJ-564050的中力阿姆帐套备份20231012的采集-转换
+10/16/2023 14:03:40 PM - INFO - 开始HKJ-564050的中力阿姆帐套备份20231012的数据恢复
+10/16/2023 14:03:40 PM - INFO - T3模式恢复
+10/16/2023 14:03:40 PM - INFO - 测试数据库连接
+10/16/2023 14:03:40 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:41 PM - WARNING - 恢复失败,HKJ-564050|中力阿姆帐套备份20231012，连接失败
+10/16/2023 14:03:41 PM - INFO - 开始HKJ-564050的中力阿姆帐套备份20231012的数据恢复结束
+10/16/2023 14:03:41 PM - WARNING - HKJ-564050的中力阿姆帐套备份20231012的数据恢复失败
+10/16/2023 14:03:41 PM - INFO - 开始HKJ-564050的双煜帐套备份20231007的采集-转换
+10/16/2023 14:03:41 PM - INFO - 开始HKJ-564050的双煜帐套备份20231007的数据恢复
+10/16/2023 14:03:41 PM - INFO - T3模式恢复
+10/16/2023 14:03:41 PM - INFO - 测试数据库连接
+10/16/2023 14:03:41 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:43 PM - WARNING - 恢复失败,HKJ-564050|双煜帐套备份20231007，连接失败
+10/16/2023 14:03:43 PM - INFO - 开始HKJ-564050的双煜帐套备份20231007的数据恢复结束
+10/16/2023 14:03:43 PM - WARNING - HKJ-564050的双煜帐套备份20231007的数据恢复失败
+10/16/2023 14:03:43 PM - INFO - 开始HKJ-564050的衣午秀帐套备份20231008的采集-转换
+10/16/2023 14:03:43 PM - INFO - 开始HKJ-564050的衣午秀帐套备份20231008的数据恢复
+10/16/2023 14:03:43 PM - INFO - T3模式恢复
+10/16/2023 14:03:43 PM - INFO - 测试数据库连接
+10/16/2023 14:03:43 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:44 PM - WARNING - 恢复失败,HKJ-564050|衣午秀帐套备份20231008，连接失败
+10/16/2023 14:03:44 PM - INFO - 开始HKJ-564050的衣午秀帐套备份20231008的数据恢复结束
+10/16/2023 14:03:44 PM - WARNING - HKJ-564050的衣午秀帐套备份20231008的数据恢复失败
+10/16/2023 14:03:44 PM - INFO - 开始HKJ-564050的诺澜帐套备份20231006的采集-转换
+10/16/2023 14:03:44 PM - INFO - 开始HKJ-564050的诺澜帐套备份20231006的数据恢复
+10/16/2023 14:03:44 PM - INFO - T3模式恢复
+10/16/2023 14:03:44 PM - INFO - 测试数据库连接
+10/16/2023 14:03:44 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:45 PM - WARNING - 恢复失败,HKJ-564050|诺澜帐套备份20231006，连接失败
+10/16/2023 14:03:45 PM - INFO - 开始HKJ-564050的诺澜帐套备份20231006的数据恢复结束
+10/16/2023 14:03:45 PM - WARNING - HKJ-564050的诺澜帐套备份20231006的数据恢复失败
+10/16/2023 14:03:45 PM - INFO - 开始YDZCW-562857的用友备份的采集-转换
+10/16/2023 14:03:45 PM - INFO - 开始YDZCW-562857的用友备份的数据恢复
+10/16/2023 14:03:45 PM - INFO - T3模式恢复
+10/16/2023 14:03:45 PM - INFO - 测试数据库连接
+10/16/2023 14:03:45 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:46 PM - WARNING - 恢复失败,YDZCW-562857|用友备份，连接失败
+10/16/2023 14:03:46 PM - INFO - 开始YDZCW-562857的用友备份的数据恢复结束
+10/16/2023 14:03:46 PM - WARNING - YDZCW-562857的用友备份的数据恢复失败
+10/16/2023 14:03:46 PM - INFO - 开始YDZPT-563851的UFDATA的采集-转换
+10/16/2023 14:03:46 PM - INFO - 开始YDZPT-563851的UFDATA的数据恢复
+10/16/2023 14:03:46 PM - INFO - T3模式恢复
+10/16/2023 14:03:46 PM - INFO - 测试数据库连接
+10/16/2023 14:03:46 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:47 PM - WARNING - 恢复失败,YDZPT-563851|UFDATA，连接失败
+10/16/2023 14:03:47 PM - INFO - 开始YDZPT-563851的UFDATA的数据恢复结束
+10/16/2023 14:03:47 PM - WARNING - YDZPT-563851的UFDATA的数据恢复失败
+10/16/2023 14:03:47 PM - INFO - 读取到YDZPT-563851的UFDATA的信息，采集转换完毕
+10/16/2023 14:03:47 PM - INFO - 开始U8_V10模式
+10/16/2023 14:03:49 PM - INFO - 获取能用来恢复的备份信息:[['D:\\自动化处理导账\\U8\\HKJ-563882\\ZT006\\UFDATA.BAK', 'HKJ-563882', 'ZT006']]
+10/16/2023 14:03:49 PM - INFO - 判断是批量采集还是单个循环
+10/16/2023 14:03:49 PM - INFO - 单个循环采集-转换模式
+10/16/2023 14:03:49 PM - INFO - 开始HKJ-563882的ZT006的采集-转换
+10/16/2023 14:03:49 PM - INFO - 开始HKJ-563882的ZT006的数据恢复
+10/16/2023 14:03:49 PM - INFO - U8模式恢复
+10/16/2023 14:03:49 PM - INFO - 测试数据库连接
+10/16/2023 14:03:49 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:50 PM - WARNING - 恢复失败,HKJ-563882|ZT006，连接失败
+10/16/2023 14:03:50 PM - INFO - 开始HKJ-563882的ZT006的数据恢复结束
+10/16/2023 14:03:50 PM - WARNING - HKJ-563882的ZT006的数据恢复失败
+10/16/2023 14:03:50 PM - INFO - 读取到HKJ-563882的ZT006的信息，采集转换完毕
+10/16/2023 14:03:50 PM - INFO - 开始T+模式
+10/16/2023 14:03:52 PM - INFO - 获取能用来恢复的备份信息:[['D:\\自动化处理导账\\T+\\YDZCW-564011\\000004_三亚美途汽车租赁有限公司_20231015095623.bak', 'YDZCW-564011', '000004_三亚美途汽车租赁有限公司_20231015095623'], ['D:\\自动化处理导账\\T+\\YDZCW-564011\\300002_车之缘2018_20231015095709.bak', 'YDZCW-564011', '300002_车之缘2018_20231015095709'], ['D:\\自动化处理导账\\T+\\YDZCW-564011\\300136_三亚美途汽车租赁有限公司_20231015100303.bak', 'YDZCW-564011', '300136_三亚美途汽车租赁有限公司_20231015100303']]
+10/16/2023 14:03:52 PM - INFO - 判断是批量采集还是单个循环
+10/16/2023 14:03:52 PM - INFO - 单个循环采集-转换模式
+10/16/2023 14:03:52 PM - INFO - 开始YDZCW-564011的000004_三亚美途汽车租赁有限公司_20231015095623的采集-转换
+10/16/2023 14:03:52 PM - INFO - 开始YDZCW-564011的000004_三亚美途汽车租赁有限公司_20231015095623的数据恢复
+10/16/2023 14:03:52 PM - INFO - T+模式恢复
+10/16/2023 14:03:52 PM - INFO - 测试数据库连接
+10/16/2023 14:03:52 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:53 PM - WARNING - 恢复失败,YDZCW-564011|000004_三亚美途汽车租赁有限公司_20231015095623，连接失败
+10/16/2023 14:03:53 PM - INFO - 开始YDZCW-564011的000004_三亚美途汽车租赁有限公司_20231015095623的数据恢复结束
+10/16/2023 14:03:53 PM - WARNING - YDZCW-564011的000004_三亚美途汽车租赁有限公司_20231015095623的数据恢复失败
+10/16/2023 14:03:53 PM - INFO - 开始YDZCW-564011的300002_车之缘2018_20231015095709的采集-转换
+10/16/2023 14:03:53 PM - INFO - 开始YDZCW-564011的300002_车之缘2018_20231015095709的数据恢复
+10/16/2023 14:03:53 PM - INFO - T+模式恢复
+10/16/2023 14:03:53 PM - INFO - 测试数据库连接
+10/16/2023 14:03:53 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:54 PM - WARNING - 恢复失败,YDZCW-564011|300002_车之缘2018_20231015095709，连接失败
+10/16/2023 14:03:54 PM - INFO - 开始YDZCW-564011的300002_车之缘2018_20231015095709的数据恢复结束
+10/16/2023 14:03:54 PM - WARNING - YDZCW-564011的300002_车之缘2018_20231015095709的数据恢复失败
+10/16/2023 14:03:54 PM - INFO - 开始YDZCW-564011的300136_三亚美途汽车租赁有限公司_20231015100303的采集-转换
+10/16/2023 14:03:54 PM - INFO - 开始YDZCW-564011的300136_三亚美途汽车租赁有限公司_20231015100303的数据恢复
+10/16/2023 14:03:54 PM - INFO - T+模式恢复
+10/16/2023 14:03:54 PM - INFO - 测试数据库连接
+10/16/2023 14:03:54 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:54 PM - WARNING - 恢复失败,YDZCW-564011|300136_三亚美途汽车租赁有限公司_20231015100303，连接失败
+10/16/2023 14:03:54 PM - INFO - 开始YDZCW-564011的300136_三亚美途汽车租赁有限公司_20231015100303的数据恢复结束
+10/16/2023 14:03:54 PM - WARNING - YDZCW-564011的300136_三亚美途汽车租赁有限公司_20231015100303的数据恢复失败
+10/16/2023 14:03:54 PM - INFO - 读取到YDZCW-564011的300136_三亚美途汽车租赁有限公司_20231015100303的信息，采集转换完毕
+10/16/2023 14:03:54 PM - INFO - 开始Kis模式
+10/16/2023 14:03:56 PM - INFO - 获取能用来恢复的备份信息:[['D:\\自动化处理导账\\金蝶\\HKJ-564000\\F安徽旭俊建设工程有限公司_20230907.bak', 'HKJ-564000', 'F安徽旭俊建设工程有限公司_20230907']]
+10/16/2023 14:03:56 PM - INFO - 判断是批量采集还是单个循环
+10/16/2023 14:03:56 PM - INFO - 单个循环采集-转换模式
+10/16/2023 14:03:56 PM - INFO - 开始HKJ-564000的F安徽旭俊建设工程有限公司_20230907的采集-转换
+10/16/2023 14:03:56 PM - INFO - 开始HKJ-564000的F安徽旭俊建设工程有限公司_20230907的数据恢复
+10/16/2023 14:03:56 PM - INFO - KIS恢复模式
+10/16/2023 14:03:56 PM - INFO - 测试数据库连接
+10/16/2023 14:03:57 PM - WARNING - 测试数据库失败
+10/16/2023 14:03:57 PM - WARNING - 恢复失败,HKJ-564000|F安徽旭俊建设工程有限公司_20230907，连接失败
+10/16/2023 14:03:57 PM - INFO - 开始HKJ-564000的F安徽旭俊建设工程有限公司_20230907的数据恢复结束
+10/16/2023 14:03:57 PM - WARNING - HKJ-564000的F安徽旭俊建设工程有限公司_20230907的数据恢复失败
+10/16/2023 14:03:57 PM - INFO - 读取到HKJ-564000的F安徽旭俊建设工程有限公司_20230907的信息，采集转换完毕
+10/16/2023 14:04:00 PM - INFO - 所有步骤完成
+10/16/2023 14:04:22 PM - INFO - 点击了设置按钮
+10/16/2023 14:04:56 PM - INFO - 日志系统初始化结束！
+10/16/2023 14:04:56 PM - INFO - 开始初始化信息
+10/16/2023 14:04:56 PM - INFO - 初始化结束
+10/16/2023 14:04:57 PM - INFO - 点击了开始按钮
+10/16/2023 14:04:57 PM - INFO - 元神启动
+10/16/2023 14:04:57 PM - INFO - 开始读取config
+10/16/2023 14:04:57 PM - INFO - 读取配置完毕
+10/16/2023 14:04:57 PM - INFO - 开始采集转换
+10/16/2023 14:04:58 PM - INFO - 开始循环跑模式
+10/16/2023 14:04:58 PM - INFO - 开始U8_T3模式
+10/16/2023 14:05:25 PM - INFO - 获取能用来恢复的备份信息:[['D:\\自动化处理导账\\用友\\HKJ-564050\\万豪帐套备份20231011\\UFDATA.bak', 'HKJ-564050', '万豪帐套备份20231011'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\中力阿姆帐套备份20231012\\UFDATA.bak', 'HKJ-564050', '中力阿姆帐套备份20231012'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\双煜帐套备份20231007\\UFDATA.bak', 'HKJ-564050', '双煜帐套备份20231007'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\衣午秀帐套备份20231008\\UFDATA.bak', 'HKJ-564050', '衣午秀帐套备份20231008'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\诺澜帐套备份20231006\\UFDATA.bak', 'HKJ-564050', '诺澜帐套备份20231006'], ['D:\\自动化处理导账\\用友\\YDZCW-562857\\用友备份\\UFDATA.bak', 'YDZCW-562857', '用友备份'], ['D:\\自动化处理导账\\用友\\YDZPT-563851\\UFDATA.bak', 'YDZPT-563851', 'UFDATA']]
+10/16/2023 14:05:25 PM - INFO - 判断是批量采集还是单个循环
+10/16/2023 14:05:25 PM - INFO - 单个循环采集-转换模式
+10/16/2023 14:05:25 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的采集-转换
+10/16/2023 14:05:25 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的数据恢复
+10/16/2023 14:05:25 PM - INFO - T3模式恢复
+10/16/2023 14:05:25 PM - INFO - 测试数据库连接
+10/16/2023 14:05:25 PM - INFO - 测试数据库连接成功
+10/16/2023 14:05:25 PM - INFO - **获取数据库D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak所有的表名字
+10/16/2023 14:05:39 PM - INFO - **获取D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak所有的数据库名字成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:39 PM - INFO - **获取数据列表开始
+10/16/2023 14:05:39 PM - INFO - **获取数据列表成功
+10/16/2023 14:05:54 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2013_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 1,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2013\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2013\ufdata.ldf'
+                                        
+10/16/2023 14:06:06 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2014_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 2,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2014\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2014\ufdata.ldf'
+                                        
+10/16/2023 14:06:17 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2015_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 3,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2015\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2015\ufdata.ldf'
+                                        
+10/16/2023 14:06:27 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2016_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 4,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2016\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2016\ufdata.ldf'
+                                        
+10/16/2023 14:06:38 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2017_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 5,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2017\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2017\ufdata.ldf'
+                                        
+10/16/2023 14:06:48 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2018_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 6,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2018\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2018\ufdata.ldf'
+                                        
+10/16/2023 14:06:57 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2019_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 7,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2019\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2019\ufdata.ldf'
+                                        
+10/16/2023 14:07:07 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2020_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 8,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2020\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2020\ufdata.ldf'
+                                        
+10/16/2023 14:07:17 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2021_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 9,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2021\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2021\ufdata.ldf'
+                                        
+10/16/2023 14:07:26 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2022_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 10,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2022\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2022\ufdata.ldf'
+                                        
+10/16/2023 14:07:36 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2023_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 11,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2023\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2023\ufdata.ldf'
+                                        
+10/16/2023 14:07:36 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的数据恢复结束
+10/16/2023 14:07:36 PM - INFO - HKJ-564050的万豪帐套备份20231011的数据恢复成功
+10/16/2023 14:07:36 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的数据采集
+10/16/2023 14:07:36 PM - INFO - U8_T3模式开始采集
+10/16/2023 14:07:36 PM - INFO - 寻找图标
+10/16/2023 14:07:36 PM - INFO - 找到图标
+10/16/2023 14:07:37 PM - INFO - 双击打开图标
+10/16/2023 14:07:42 PM - INFO - 寻找登录界面
+10/16/2023 14:07:45 PM - INFO - 找到登录界面
+10/16/2023 14:07:49 PM - INFO - 寻找主界面
+10/16/2023 14:07:49 PM - WARNING - 没有找到主界面
+10/16/2023 14:07:49 PM - INFO - HKJ-564050的万豪帐套备份20231011的数据采集结束
+10/16/2023 14:07:50 PM - WARNING - HKJ-564050的万豪帐套备份20231011的数据采集失败
+10/16/2023 14:07:50 PM - INFO - 开始HKJ-564050的中力阿姆帐套备份20231012的采集-转换
+10/16/2023 14:07:50 PM - INFO - 开始HKJ-564050的中力阿姆帐套备份20231012的数据恢复
+10/16/2023 14:07:50 PM - INFO - T3模式恢复
+10/16/2023 14:07:50 PM - INFO - 测试数据库连接
+10/16/2023 14:07:50 PM - INFO - 测试数据库连接成功
+10/16/2023 14:07:50 PM - INFO - **获取数据库D:\自动化处理导账\用友\HKJ-564050\中力阿姆帐套备份20231012\UFDATA.bak所有的表名字
+10/16/2023 14:07:50 PM - INFO - **获取D:\自动化处理导账\用友\HKJ-564050\中力阿姆帐套备份20231012\UFDATA.bak所有的数据库名字成功
+10/16/2023 14:07:50 PM - INFO - **获取数据列表开始
+10/16/2023 14:07:50 PM - INFO - **获取数据列表成功
+10/16/2023 14:07:50 PM - INFO - **获取数据列表开始
+10/16/2023 14:07:50 PM - INFO - **获取数据列表成功
+10/16/2023 14:07:50 PM - INFO - **获取数据列表开始
+10/16/2023 14:07:50 PM - INFO - **获取数据列表成功
+10/16/2023 14:07:50 PM - INFO - **获取数据列表开始
+10/16/2023 14:07:50 PM - INFO - **获取数据列表成功
+10/16/2023 14:07:50 PM - INFO - **获取数据列表开始
+10/16/2023 14:07:50 PM - INFO - **获取数据列表成功
+10/16/2023 14:08:00 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_011_2019_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\中力阿姆帐套备份20231012\UFDATA.bak' WITH  FILE = 1,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\中力阿姆帐套备份20231012\UFDATA_011_2019\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\中力阿姆帐套备份20231012\UFDATA_011_2019\ufdata.ldf'
+                                        
+10/16/2023 14:08:09 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_011_2020_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\中力阿姆帐套备份20231012\UFDATA.bak' WITH  FILE = 2,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\中力阿姆帐套备份20231012\UFDATA_011_2020\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\中力阿姆帐套备份20231012\UFDATA_011_2020\ufdata.ldf'
+                                        
+10/16/2023 14:08:19 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_011_2021_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\中力阿姆帐套备份20231012\UFDATA.bak' WITH  FILE = 3,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\中力阿姆帐套备份20231012\UFDATA_011_2021\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\中力阿姆帐套备份20231012\UFDATA_011_2021\ufdata.ldf'
+                                        
+10/16/2023 14:16:45 PM - INFO - 日志系统初始化结束！
+10/16/2023 14:16:45 PM - INFO - 开始初始化信息
+10/16/2023 14:16:45 PM - INFO - 初始化结束
+10/16/2023 14:16:50 PM - INFO - 点击了开始按钮
+10/16/2023 14:16:50 PM - INFO - 元神启动
+10/16/2023 14:16:50 PM - INFO - 开始读取config
+10/16/2023 14:16:50 PM - INFO - 读取配置完毕
+10/16/2023 14:16:50 PM - INFO - 开始采集转换
+10/16/2023 14:16:51 PM - INFO - 开始循环跑模式
+10/16/2023 14:16:51 PM - INFO - 开始U8_T3模式
+10/16/2023 14:17:19 PM - INFO - 获取能用来恢复的备份信息:[['D:\\自动化处理导账\\用友\\HKJ-564050\\万豪帐套备份20231011\\UFDATA.bak', 'HKJ-564050', '万豪帐套备份20231011'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\中力阿姆帐套备份20231012\\UFDATA.bak', 'HKJ-564050', '中力阿姆帐套备份20231012'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\双煜帐套备份20231007\\UFDATA.bak', 'HKJ-564050', '双煜帐套备份20231007'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\衣午秀帐套备份20231008\\UFDATA.bak', 'HKJ-564050', '衣午秀帐套备份20231008'], ['D:\\自动化处理导账\\用友\\HKJ-564050\\诺澜帐套备份20231006\\UFDATA.bak', 'HKJ-564050', '诺澜帐套备份20231006'], ['D:\\自动化处理导账\\用友\\YDZCW-562857\\用友备份\\UFDATA.bak', 'YDZCW-562857', '用友备份'], ['D:\\自动化处理导账\\用友\\YDZPT-563851\\UFDATA.bak', 'YDZPT-563851', 'UFDATA']]
+10/16/2023 14:17:19 PM - INFO - 判断是批量采集还是单个循环
+10/16/2023 14:17:19 PM - INFO - 单个循环采集-转换模式
+10/16/2023 14:17:19 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的采集-转换
+10/16/2023 14:17:19 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的数据恢复
+10/16/2023 14:17:19 PM - INFO - T3模式恢复
+10/16/2023 14:17:19 PM - INFO - 测试数据库连接
+10/16/2023 14:17:19 PM - INFO - 测试数据库连接成功
+10/16/2023 14:17:19 PM - INFO - **获取数据库D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak所有的表名字
+10/16/2023 14:17:35 PM - INFO - **获取D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak所有的数据库名字成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:35 PM - INFO - **获取数据列表开始
+10/16/2023 14:17:35 PM - INFO - **获取数据列表成功
+10/16/2023 14:17:48 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2013_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 1,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2013\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2013\ufdata.ldf'
+                                        
+10/16/2023 14:18:00 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2014_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 2,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2014\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2014\ufdata.ldf'
+                                        
+10/16/2023 14:18:11 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2015_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 3,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2015\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2015\ufdata.ldf'
+                                        
+10/16/2023 14:18:22 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2016_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 4,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2016\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2016\ufdata.ldf'
+                                        
+10/16/2023 14:18:33 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2017_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 5,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2017\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2017\ufdata.ldf'
+                                        
+10/16/2023 14:18:43 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2018_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 6,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2018\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2018\ufdata.ldf'
+                                        
+10/16/2023 14:18:52 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2019_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 7,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2019\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2019\ufdata.ldf'
+                                        
+10/16/2023 14:19:02 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2020_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 8,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2020\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2020\ufdata.ldf'
+                                        
+10/16/2023 14:19:12 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2021_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 9,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2021\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2021\ufdata.ldf'
+                                        
+10/16/2023 14:19:22 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2022_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 10,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2022\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2022\ufdata.ldf'
+                                        
+10/16/2023 14:19:31 PM - INFO - 恢复成功，RESTORE DATABASE [UFDATA_010_2023_HKJ-564050] FROM  DISK = N'D:\自动化处理导账\用友\HKJ-564050\万豪帐套备份20231011\UFDATA.bak' WITH  FILE = 11,NOUNLOAD ,STATS = 10,RECOVERY,REPLACE 
+                                        ,MOVE 'Ufmodel' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2023\ufdata.mdf'
+                                        ,MOVE 'Ufmodel_LOG' TO 'D:\DaoAutoGui\temp\HKJ-564050\万豪帐套备份20231011\UFDATA_010_2023\ufdata.ldf'
+                                        
+10/16/2023 14:19:31 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的数据恢复结束
+10/16/2023 14:19:31 PM - INFO - HKJ-564050的万豪帐套备份20231011的数据恢复成功
+10/16/2023 14:19:32 PM - INFO - 开始HKJ-564050的万豪帐套备份20231011的数据采集
+10/16/2023 14:19:32 PM - INFO - U8_T3模式开始采集
+10/16/2023 14:19:32 PM - INFO - 寻找图标
+10/16/2023 14:19:32 PM - INFO - 找到图标
+10/16/2023 14:19:32 PM - INFO - 双击打开图标
+10/16/2023 14:19:37 PM - INFO - 寻找登录界面
+10/16/2023 14:19:48 PM - INFO - 找到登录界面
+10/16/2023 14:19:51 PM - INFO - 寻找主界面
+10/16/2023 14:19:51 PM - WARNING - 没有找到主界面
+10/16/2023 14:19:51 PM - INFO - HKJ-564050的万豪帐套备份20231011的数据采集结束
+10/16/2023 14:19:52 PM - WARNING - HKJ-564050的万豪帐套备份20231011的数据采集失败
+10/16/2023 14:19:52 PM - INFO - 开始HKJ-564050的中力阿姆帐套备份20231012的采集-转换
+10/16/2023 14:19:52 PM - INFO - 开始HKJ-564050的中力阿姆帐套备份20231012的数据恢复
+10/16/2023 14:19:52 PM - INFO - T3模式恢复
+10/16/2023 14:19:52 PM - INFO - 测试数据库连接
+10/16/2023 14:19:52 PM - INFO - 测试数据库连接成功
+10/16/2023 14:19:52 PM - INFO - **获取数据库D:\自动化处理导账\用友\HKJ-564050\中力阿姆帐套备份20231012\UFDATA.bak所有的表名字
+10/16/2023 14:19:52 PM - INFO - **获取D:\自动化处理导账\用友\HKJ-564050\中力阿姆帐套备份20231012\UFDATA.bak所有的数据库名字成功
+10/16/2023 14:19:52 PM - INFO - **获取数据列表开始
+10/16/2023 14:19:52 PM - INFO - **获取数据列表成功
+10/16/2023 14:19:52 PM - INFO - **获取数据列表开始
+10/16/2023 14:19:52 PM - INFO - **获取数据列表成功
+10/16/2023 14:19:52 PM - INFO - **获取数据列表开始
+10/16/2023 14:19:52 PM - INFO - **获取数据列表成功
+10/16/2023 14:19:52 PM - INFO - **获取数据列表开始
+10/16/2023 14:19:52 PM - INFO - **获取数据列表成功
+10/16/2023 14:19:52 PM - INFO - **获取数据列表开始
+10/16/2023 14:19:52 PM - INFO - **获取数据列表成功

@@ -1,0 +1,19 @@
+{
+  "U8_V10":{
+    "keypath":"U8" ,
+    "pathlevel":"account",
+    "isAll":"False",
+  "datatype": ["BA_","BAK","ba_","mdf"]},
+   "U8_T3":{ "keypath":"用友" ,
+    "pathlevel":"issue",
+    "isAll":"False",
+    "datatype": ["BA_","BAK","ba_","mdf"]},
+   "Kis": {"keypath":"金蝶" ,
+    "pathlevel":"issue",
+    "isAll":"False",
+    "datatype": ["BA_","BAK","ba_","mdf"]},
+   "T+":{"keypath":"T+" ,
+    "pathlevel":"issue",
+    "isAll":"False",
+    "datatype": ["BA_","BAK","ba_","mdf"]}
+}
