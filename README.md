@@ -4,6 +4,10 @@ DaoAuto 是一个基于 PyAutoGUI 与 OpenCV 的桌面自动化项目，用于�
 
 > ⚠️ 本工具依赖 Windows 桌面环境及标准分辨率截图模板，当前不支持无图形界面或远程桌面会话环境。
 
+## 预览
+
+<img width="1378" height="1817" alt="图片2" src="https://github.com/user-attachments/assets/eaa906e6-e7af-46bd-a4d7-17e27d6d96b5" />
+
 ## 功能特性
 
 - **可视化启动器**：基于 `PyQt5` 与 `qfluentwidgets` 的主界面，支持开始、日志、配置、自助报表等操作。
